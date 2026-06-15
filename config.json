@@ -1,0 +1,20 @@
+{
+  "input": {
+    "skdupd_dir": "input",
+    "tsdupd_file": null
+  },
+  "output": {
+    "base_dir": "output"
+  },
+  "tools": {
+    "skdupd2csv": "skdupd2csv",
+    "csv2skdupd": "csv2skdupd"
+  },
+  "gtfs": {
+    "default_timezone": "UTC",
+    "default_agency_url": "https://uic.org"
+  },
+  "comparison": {
+    "skip_known_losses": true
+  }
+}
